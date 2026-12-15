@@ -118,6 +118,12 @@ export const Route = createFileRoute('/api/public/hooks/process-notifications')(
             continue
           }
           const mode = modeFor.get(userId) ?? 'instant'
+          if (mode === 'off') {
+            // Notifications are switched off for this user: drop the queued
+            // rows without sending anything.
+            sentIds.push(...rows.map((r) => r.id))
+            continue
+          }
           const useDigest = mode === 'digest' && rows.length > 1
 
           // Helper to call our transactional send route via internal pgmq enqueue
