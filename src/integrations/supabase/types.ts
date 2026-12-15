@@ -19,6 +19,7 @@ export type Database = {
           id: number
           key: string
         }
+        ComputedFields: never
         Insert: {
           id?: number
           key: string
@@ -39,6 +40,7 @@ export type Database = {
           project_id: string | null
           task_id: string | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor_id?: string | null
@@ -82,6 +84,7 @@ export type Database = {
           signups_enabled: boolean
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           agency_name?: string
           id?: number
@@ -113,6 +116,7 @@ export type Database = {
           renewed: boolean
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           client_name: string
           created_at?: string
@@ -150,6 +154,7 @@ export type Database = {
           id: string
           revealed_at: string
         }
+        ComputedFields: never
         Insert: {
           actor_id: string
           credential_id: string
@@ -177,6 +182,7 @@ export type Database = {
           domain_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           domain_id: string
           user_id: string
@@ -201,6 +207,7 @@ export type Database = {
           last_sent_at: string | null
           next_due_at: string | null
         }
+        ComputedFields: never
         Insert: {
           domain_id: string
           last_sent_at?: string | null
@@ -232,6 +239,7 @@ export type Database = {
           status: string
           template_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error_message?: string | null
@@ -264,6 +272,7 @@ export type Database = {
           transactional_email_ttl_minutes: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auth_email_ttl_minutes?: number
           batch_size?: number
@@ -292,6 +301,7 @@ export type Database = {
           token: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -314,16 +324,17 @@ export type Database = {
           created_at: string
           event_type: string
           id: string
-          meta: Json
+          meta: NonNullable<Json>
           project_id: string | null
           task_id: string | null
         }
+        ComputedFields: never
         Insert: {
           actor_id?: string | null
           created_at?: string
           event_type: string
           id?: string
-          meta?: Json
+          meta?: NonNullable<Json>
           project_id?: string | null
           task_id?: string | null
         }
@@ -332,7 +343,7 @@ export type Database = {
           created_at?: string
           event_type?: string
           id?: string
-          meta?: Json
+          meta?: NonNullable<Json>
           project_id?: string | null
           task_id?: string | null
         }
@@ -347,7 +358,7 @@ export type Database = {
           event_id: string | null
           event_type: string
           id: string
-          payload: Json
+          payload: NonNullable<Json>
           project_id: string | null
           scheduled_for: string
           sent_at: string | null
@@ -355,6 +366,7 @@ export type Database = {
           task_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           dedup_key: string
@@ -363,7 +375,7 @@ export type Database = {
           event_id?: string | null
           event_type: string
           id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           project_id?: string | null
           scheduled_for?: string
           sent_at?: string | null
@@ -379,7 +391,7 @@ export type Database = {
           event_id?: string | null
           event_type?: string
           id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           project_id?: string | null
           scheduled_for?: string
           sent_at?: string | null
@@ -412,6 +424,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           digest_frequency?: Database["public"]["Enums"]["notification_digest_frequency"]
           digest_hour?: number
@@ -451,6 +464,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -482,6 +496,7 @@ export type Database = {
           url: string | null
           username: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -524,6 +539,7 @@ export type Database = {
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           added_at?: string
           added_by?: string | null
@@ -564,6 +580,7 @@ export type Database = {
           status: Database["public"]["Enums"]["project_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           client_name?: string
           color?: string
@@ -609,6 +626,7 @@ export type Database = {
           status: Database["public"]["Enums"]["sprint_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -651,6 +669,7 @@ export type Database = {
           metadata: Json | null
           reason: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -673,6 +692,7 @@ export type Database = {
           task_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           assigned_at?: string
           task_id: string
@@ -704,6 +724,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -735,6 +756,7 @@ export type Database = {
           task_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           body: string
           created_at?: string
@@ -771,6 +793,7 @@ export type Database = {
           task_id: string
           url: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -802,6 +825,7 @@ export type Database = {
           template_id: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           default_due_offset_days?: number | null
@@ -843,6 +867,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           color?: string
           created_at?: string
@@ -885,6 +910,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           approved_at?: string | null
           approved_by?: string | null
@@ -947,6 +973,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -992,7 +1019,10 @@ export type Database = {
         }
         Returns: undefined
       }
-      generate_due_date_reminders: { Args: never; Returns: number }
+      generate_due_date_reminders: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       has_role: {
         Args: {
           _role: Database["public"]["Enums"]["app_role"]
@@ -1000,7 +1030,7 @@ export type Database = {
         }
         Returns: boolean
       }
-      is_authenticated: { Args: never; Returns: boolean }
+      is_authenticated: { Args: Record<PropertyKey, never>; Returns: boolean }
       is_project_member: {
         Args: { _project_id: string; _user_id: string }
         Returns: boolean
